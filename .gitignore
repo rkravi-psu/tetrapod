@@ -1,0 +1,7 @@
+# Outputs of the notebooks: tables, figures, cached fits and weights (all can be regenerated)
+test/results/
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

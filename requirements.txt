@@ -1,0 +1,13 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-image
+tifffile
+hyperspy
+atomap
+torch<2.10   # newer PyTorch (2.16 tested) breaks "import atomai" through gpytorch / linear_operator
+atomai
+six          # needed by a HyperSpy dependency but not always installed with it
+tqdm
+ipykernel

@@ -1,0 +1,20 @@
+name: in2se3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - numpy
+      - scipy
+      - pandas
+      - matplotlib
+      - scikit-image
+      - tifffile
+      - hyperspy
+      - atomap
+      - torch<2.10
+      - atomai
+      - six
+      - tqdm
+      - ipykernel
