@@ -1,0 +1,102 @@
+{
+  "kind": "training",
+  "material": "In2Se3",
+  "source_folder": "C:\\Users\\user\\Desktop\\Hackathon3\\sim_In2Se3_train",
+  "source_file": "in2se3_100_cell.tif",
+  "source_cif": "beta_In2Se3_QE_relaxed.cif",
+  "zone": "100",
+  "source_fp": "20",
+  "source_thickness_nominal_nm": [
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+  ],
+  "source_thickness_nm": [
+    9.9496,
+    19.8992,
+    29.8488,
+    40.1964,
+    50.146
+  ],
+  "source_cell_A": [
+    6.893285,
+    27.23676
+  ],
+  "source_pixels": [
+    35,
+    137
+  ],
+  "size_px": 256,
+  "pixel_A": 0.099172,
+  "rotation_deg": [
+    -90.0,
+    90.0
+  ],
+  "blur_sigma_A": [
+    0.2,
+    0.6
+  ],
+  "scale_diff": [
+    -0.02,
+    0.02
+  ],
+  "shear": [
+    -0.02,
+    0.02
+  ],
+  "jitter_sigma_px": [
+    0.0,
+    0.5
+  ],
+  "dose_low_e_per_A2": [
+    100000.0,
+    1000000.0
+  ],
+  "dose_high_e_per_A2": [
+    10000.0,
+    100000.0
+  ],
+  "N_e_low": [
+    983.5085584,
+    9835.085584
+  ],
+  "N_e_high": [
+    98.35085584,
+    983.5085584
+  ],
+  "N_e_rule": "N_e (electrons per pixel) = dose (e/A^2) x pixel_A^2, log-uniform",
+  "read_frac": [
+    0.0,
+    0.05
+  ],
+  "row_frac": [
+    0.0,
+    0.03
+  ],
+  "normalization": "per-image 1-99 percentile -> 0-1, no clipping",
+  "labels": "all columns with pixel centre in [-0.5, size-0.5]; site = U-Net 4-class label",
+  "rng_seed": 1,
+  "script": "In2Se3_dataset.py",
+  "created": "2026-12-06 19:36:32",
+  "n_images": 1000,
+  "mix_percent": {
+    "clean": 10,
+    "low": 0,
+    "high": 90
+  },
+  "prefix_of": "N1000_clean10_low0_high90",
+  "group_counts": {
+    "clean": 100,
+    "low": 0,
+    "high": 900
+  },
+  "thickness_counts": {
+    "10": 200,
+    "20": 200,
+    "30": 200,
+    "40": 200,
+    "50": 200
+  }
+}
